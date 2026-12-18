@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/toolkit.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#245c48" />
+    <meta
+      name="description"
+      content="Merge, split, rotate, and reorder PDFs. Turn JPG and PNG images into PDF pages. Free, private, and processed entirely in your browser."
+    />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; font-src 'self' blob: data:; connect-src 'self'; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'"
+    />
+    <title>Private Document Toolkit - your documents, your device</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript
+      >This toolkit processes files locally using JavaScript. Enable JavaScript in a modern browser
+      to organize your documents. No files are uploaded.</noscript
+    >
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

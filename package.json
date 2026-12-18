@@ -1,0 +1,43 @@
+{
+  "name": "private-document-toolkit",
+  "private": true,
+  "version": "1.0.0",
+  "description": "A private, browser-only PDF and image organizer. No uploads, accounts, or document storage.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=26"
+  },
+  "type": "module",
+  "scripts": {
+    "predev": "node scripts/copy-pdf-assets.mjs",
+    "dev": "vite --host 127.0.0.1",
+    "prebuild": "node scripts/copy-pdf-assets.mjs",
+    "build": "tsc -b && vite build",
+    "lint": "oxlint",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "preview": "vite preview --host 127.0.0.1"
+  },
+  "dependencies": {
+    "lucide-react": "^1.90.0",
+    "pdf-lib": "1.17.1",
+    "pdfjs-dist": "6.5.438",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "1.66.0",
+    "@types/node": "^26.6.6",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "oxlint": "^1.94.0",
+    "prettier": "3.10.2",
+    "typescript": "~7.0.2",
+    "vitest": "^5.1.2",
+    "vite": "^8.4.0"
+  }
+}

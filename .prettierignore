@@ -1,0 +1,9 @@
+node_modules
+dist
+public/pdf-assets
+public/THIRD_PARTY_NOTICES.txt
+playwright-report
+test-results
+coverage
+package-lock.json
+.tooling
