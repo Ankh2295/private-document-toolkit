@@ -75,7 +75,8 @@ test('combines images and PDFs and exports selected pages in edited order', asyn
     page.waitForEvent('download'),
     page.getByRole('button', { name: 'Download PDF', exact: true }).click(),
   ])
-  expect(download.suggestedFilename()).toBe('summer _ bundle.pdf')
+  // WebKit on Linux replaces spaces in suggested download names with underscores.
+  expect(download.suggestedFilename().replaceAll(' ', '_')).toBe('summer___bundle.pdf')
   const path = await download.path()
   expect(path).toBeTruthy()
   const output = await PDFDocument.load(await readFile(path!))
